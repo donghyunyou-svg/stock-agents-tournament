@@ -3,9 +3,13 @@
     "agent01_momentum": {
       "agent_id": "agent01_momentum",
       "budget": 10000000,
-      "cash": 9279167.349656232,
-      "holdings": {},
-      "avg_cost": {},
+      "cash": 6030971.620990694,
+      "holdings": {
+        "051910": 12.186523723751147
+      },
+      "avg_cost": {
+        "051910": 266500.0
+      },
       "history": [
         {
           "date": "2026-09-16",
@@ -733,6 +737,15 @@
           "cash": 9279167.349656232,
           "equity": 0,
           "holdings": {}
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 9278680.193370374,
+          "cash": 6030971.620990694,
+          "equity": 3247708.572379681,
+          "holdings": {
+            "051910": 12.186523723751147
+          }
         }
       ],
       "peak_nav": 10346835.970463125,
@@ -1362,10 +1375,17 @@
           "cash": 8441193.316207789,
           "equity": 0,
           "holdings": {}
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 8441193.316207789,
+          "cash": 8441193.316207789,
+          "equity": 0,
+          "holdings": {}
         }
       ],
       "peak_nav": 10017012.925811348,
-      "halt_days_remaining": 1
+      "halt_days_remaining": 0
     },
     "agent03_value_proxy": {
       "agent_id": "agent03_value_proxy",
@@ -1955,10 +1975,17 @@
           "cash": 8587134.528405454,
           "equity": 0,
           "holdings": {}
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 8587134.528405454,
+          "cash": 8587134.528405454,
+          "equity": 0,
+          "holdings": {}
         }
       ],
       "peak_nav": 10133066.4096164,
-      "halt_days_remaining": 2
+      "halt_days_remaining": 1
     },
     "agent04_ma_cross": {
       "agent_id": "agent04_ma_cross",
@@ -2677,10 +2704,17 @@
           "cash": 8538473.019971464,
           "equity": 0,
           "holdings": {}
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 8538473.019971464,
+          "cash": 8538473.019971464,
+          "equity": 0,
+          "holdings": {}
         }
       ],
       "peak_nav": 10172336.711030778,
-      "halt_days_remaining": 0
+      "halt_days_remaining": 3
     },
     "agent05_macd": {
       "agent_id": "agent05_macd",
@@ -3349,10 +3383,17 @@
           "cash": 8767354.649039052,
           "equity": 0,
           "holdings": {}
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 8767354.649039052,
+          "cash": 8767354.649039052,
+          "equity": 0,
+          "holdings": {}
         }
       ],
       "peak_nav": 10367117.919768259,
-      "halt_days_remaining": 3
+      "halt_days_remaining": 2
     },
     "agent06_volume_breakout": {
       "agent_id": "agent06_volume_breakout",
@@ -3847,6 +3888,13 @@
           "cash": 9629428.499184959,
           "equity": 0,
           "holdings": {}
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 9629428.499184959,
+          "cash": 9629428.499184959,
+          "equity": 0,
+          "holdings": {}
         }
       ],
       "peak_nav": 10000000,
@@ -3855,18 +3903,18 @@
     "agent07_macro_rotation": {
       "agent_id": "agent07_macro_rotation",
       "budget": 10000000,
-      "cash": 4496799.974507488,
+      "cash": 4489173.687652261,
       "holdings": {
-        "AAPL": 3417.2526761861286,
         "051910": 4.392209456270043,
         "005380": 4.161452512968663,
-        "000660": 0.9096395482059668
+        "000660": 0.9096395482059668,
+        "005930": 6.343509100172064
       },
       "avg_cost": {
-        "AAPL": 347.5247059880038,
         "051910": 227999.99999999997,
         "005380": 274000.0,
-        "000660": 1253000.0
+        "000660": 1253000.0,
+        "005930": 178600.0
       },
       "history": [
         {
@@ -4694,6 +4742,18 @@
             "051910": 4.392209456270043,
             "005380": 4.161452512968663,
             "000660": 0.9096395482059668
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 9061236.857619926,
+          "cash": 4489173.687652261,
+          "equity": 4572063.169967665,
+          "holdings": {
+            "051910": 4.392209456270043,
+            "005380": 4.161452512968663,
+            "000660": 0.9096395482059668,
+            "005930": 6.343509100172064
           }
         }
       ],
@@ -5620,10 +5680,17 @@
           "cash": 8449346.818047237,
           "equity": 0,
           "holdings": {}
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 8449346.818047237,
+          "cash": 8449346.818047237,
+          "equity": 0,
+          "holdings": {}
         }
       ],
       "peak_nav": 10000000,
-      "halt_days_remaining": 3
+      "halt_days_remaining": 2
     },
     "agent09_dual_momentum": {
       "agent_id": "agent09_dual_momentum",
@@ -6295,6 +6362,13 @@
         },
         {
           "date": "2026-12-17",
+          "nav": 9073538.764142651,
+          "cash": 9073538.764142651,
+          "equity": 0,
+          "holdings": {}
+        },
+        {
+          "date": "2026-12-18",
           "nav": 9073538.764142651,
           "cash": 9073538.764142651,
           "equity": 0,
@@ -7275,10 +7349,17 @@
           "cash": 8521292.839088721,
           "equity": 0,
           "holdings": {}
+        },
+        {
+          "date": "2026-12-18",
+          "nav": 8521292.839088721,
+          "cash": 8521292.839088721,
+          "equity": 0,
+          "holdings": {}
         }
       ],
       "peak_nav": 10176531.697881166,
-      "halt_days_remaining": 1
+      "halt_days_remaining": 0
     }
   },
   "tournament": {
@@ -7289,13 +7370,13 @@
       "agent05_macd": 6,
       "agent04_ma_cross": 7,
       "agent08_vol_targeting": 7,
-      "agent07_macro_rotation": 7,
+      "agent07_macro_rotation": 8,
       "agent09_dual_momentum": 7,
       "agent02_mean_reversion": 11,
       "agent10_buy_hold": 1
     },
     "week_points": {
-      "agent07_macro_rotation": 3,
+      "agent07_macro_rotation": 4,
       "agent02_mean_reversion": 1
     },
     "daily_results": [
@@ -8381,6 +8462,22 @@
           "agent05_macd": 0.0,
           "agent06_volume_breakout": -0.003941265685105111,
           "agent07_macro_rotation": 0.0012196944894653505,
+          "agent08_vol_targeting": 0.0,
+          "agent09_dual_momentum": 0.0,
+          "agent10_buy_hold": 0.0
+        },
+        "winner": "agent07_macro_rotation"
+      },
+      {
+        "date": "2026-12-18",
+        "returns": {
+          "agent01_momentum": -5.2500000000121894e-05,
+          "agent02_mean_reversion": 0.0,
+          "agent03_value_proxy": 0.0,
+          "agent04_ma_cross": 0.0,
+          "agent05_macd": 0.0,
+          "agent06_volume_breakout": 0.0,
+          "agent07_macro_rotation": 0.007758667222177662,
           "agent08_vol_targeting": 0.0,
           "agent09_dual_momentum": 0.0,
           "agent10_buy_hold": 0.0
